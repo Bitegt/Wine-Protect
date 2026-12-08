@@ -30,7 +30,8 @@
 1. Включите поддержку 32-битных приложений и скачайте пакет:
 ```bash
 sudo dpkg --add-architecture i386 && sudo apt update
-wget https://github.com
+wget https://github.com/Bitegt/Wine-Protect/raw/main/wine-protect_1.0_all.deb
+
 
 ```
 
