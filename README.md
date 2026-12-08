@@ -3,10 +3,8 @@
   <p><b>Графическая песочница для безопасного запуска Windows-программ (<code>.exe</code>, <code>.msi</code>) в Linux</b></p>
   <p>Фирменный инструмент безопасности дистрибутива <b>Xshelf OS</b> 🐧</p>
 
-  ![Python](https://shields.io)
-  ![GTK3](https://shields.io)
-  ![Linux](https://shields.io)
-  ![License](https://shields.io)
+  <p><code>🐍 Python 3</code> &nbsp;•&nbsp; <code>🎨 GTK 3</code> &nbsp;•&nbsp; <code>📦 Firejail + Wine</code> &nbsp;•&nbsp; <code>⚖️ GPL-3.0</code></p>
+
 </div>
 
 ---
