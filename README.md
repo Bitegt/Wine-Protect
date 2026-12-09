@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="Безымянный%20%2830%29.jpeg" alt="Double Metal Inc." width="550">
+  <img src="banner.jpg" alt="Double Metal Inc." width="550">
 </p>
+
 
 
 <div align="center">
@@ -50,3 +51,9 @@ sudo apt install -y ./wine-protect_1.0_all.deb wine32:i386
 
 ---
 <p align="center">Если проект показался интересным — поддержите его звёздочкой ⭐ в правом верхнем углу!</p>
+
+---
+<p align="center">
+  <b>© 2026 Double Metal Inc. — Security & OS Division</b><br>
+  <i>Разработчики Xshelf OS и Wine Protect</i>
+</p>
