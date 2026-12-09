@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="Безымянный%20%2830%29.jpeg" alt="Double Metal Inc." width="550">
+</p>
+
+
 <div align="center">
   <h1>🛡️ Wine Protect</h1>
   <p><b>Графическая песочница для безопасного запуска Windows-программ (<code>.exe</code>, <code>.msi</code>) в Linux</b></p>
